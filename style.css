@@ -1,0 +1,304 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+
+    background: linear-gradient(
+        135deg,
+        #0f0f1a,
+        #1b1b2f,
+        #2d1b3d
+    );
+
+    color: white;
+    height: 100vh;
+}
+
+/* ================= SECTION ================= */
+
+.section {
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    transition: opacity 0.8s ease;
+
+    padding: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* ================= GLASS CARD ================= */
+
+.glass-card {
+
+    width: 90%;
+    max-width: 600px;
+
+    background: rgba(255,255,255,0.08);
+
+    border: 1px solid rgba(255,255,255,0.15);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border-radius: 25px;
+
+    padding: 40px 30px;
+
+    text-align: center;
+
+    box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+
+    animation: fadeIn 1s ease;
+}
+
+/* ================= TITLES ================= */
+
+.main-title,
+.question-title,
+.success-title {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.subtitle,
+.success-text,
+.memory-card p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    line-height: 1.7;
+}
+
+/* ================= MEMORY IMAGES ================= */
+
+.memory-img {
+
+    width: 100%;
+    max-height: 320px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    margin-bottom: 25px;
+
+    border: 2px solid rgba(255,255,255,0.15);
+
+    transition: transform 0.4s ease;
+}
+
+.memory-img:hover {
+    transform: scale(1.03);
+}
+
+/* ================= BUTTONS ================= */
+
+button {
+
+    border: none;
+    outline: none;
+    cursor: pointer;
+
+    font-family: inherit;
+
+    transition: all 0.3s ease;
+}
+
+.main-btn,
+.next-btn,
+.yes-btn,
+.no-btn {
+
+    margin-top: 25px;
+
+    padding: 14px 28px;
+
+    border-radius: 999px;
+
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+/* MAIN BUTTONS */
+
+.main-btn,
+.next-btn {
+    background: white;
+    color: #111;
+}
+
+.main-btn:hover,
+.next-btn:hover {
+    transform: translateY(-3px);
+}
+
+/* YES BUTTON */
+
+.yes-btn {
+    background: #ff4f8b;
+    color: white;
+}
+
+.yes-btn:hover {
+    transform: scale(1.08);
+}
+
+/* NO BUTTON */
+
+.no-btn {
+    background: rgba(255,255,255,0.15);
+    color: white;
+
+    position: relative;
+}
+
+/* ================= BUTTON GROUP ================= */
+
+.button-group {
+
+    margin-top: 30px;
+
+    display: flex;
+    justify-content: center;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+/* ================= FLOATING HEARTS ================= */
+
+.hearts-container {
+
+    position: fixed;
+
+    width: 100%;
+    height: 100%;
+
+    overflow: hidden;
+
+    z-index: -1;
+}
+
+.heart {
+
+    position: absolute;
+
+    bottom: -20px;
+
+    color: rgba(255,255,255,0.2);
+
+    animation: floatUp linear forwards;
+}
+
+/* ================= PHOTO FRAME ================= */
+
+.photo-frame {
+
+    width: 260px;
+    height: 260px;
+
+    margin: 25px auto;
+
+    border-radius: 25px;
+
+    overflow: hidden;
+
+    border: 2px solid rgba(255,255,255,0.2);
+
+    box-shadow: 0 0 30px rgba(255,105,180,0.25);
+
+    background: rgba(255,255,255,0.05);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.photo-frame img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+/* ================= INPUT ================= */
+
+input[type="file"] {
+
+    margin-top: 15px;
+
+    color: white;
+}
+
+/* ================= ANIMATIONS ================= */
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes floatUp {
+
+    from {
+        transform: translateY(0);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    to {
+        transform: translateY(-120vh);
+        opacity: 0;
+    }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 768px) {
+
+    .main-title,
+    .question-title,
+    .success-title {
+        font-size: 2rem;
+    }
+
+    .glass-card {
+        padding: 30px 20px;
+    }
+
+    .memory-img {
+        max-height: 250px;
+    }
+
+    .photo-frame {
+        width: 220px;
+        height: 220px;
+    }
+}

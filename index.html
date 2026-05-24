@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For You 💖</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- MUSIC -->
+    <audio id="bgMusic" loop>
+        <source src="music/song.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- FLOATING HEARTS -->
+    <div class="hearts-container"></div>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero section">
+
+        <div class="glass-card">
+
+            <h1 class="main-title">
+                Hey You 💖
+            </h1>
+
+            <p class="subtitle">
+                I made something for you...
+            </p>
+
+            <button id="startBtn" class="main-btn">
+                Start
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= MEMORY 1 ================= -->
+
+    <section class="memory section hidden">
+
+        <div class="glass-card memory-card">
+
+            <img src="images/photo1.jpg" alt="" class="memory-img">
+
+            <h2>Somehow...</h2>
+
+            <p>
+                You became my favorite notification.
+            </p>
+
+            <button class="next-btn">
+                Next →
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= MEMORY 2 ================= -->
+
+    <section class="memory section hidden">
+
+        <div class="glass-card memory-card">
+
+            <img src="images/photo2.jpg" alt="" class="memory-img">
+
+            <h2>And honestly...</h2>
+
+            <p>
+                You made ordinary days feel special.
+            </p>
+
+            <button class="next-btn">
+                Next →
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= MEMORY 3 ================= -->
+
+    <section class="memory section hidden">
+
+        <div class="glass-card memory-card">
+
+            <img src="images/photo3.jpg" alt="" class="memory-img">
+
+            <h2>So...</h2>
+
+            <p>
+                I guess there’s something I want to ask you.
+            </p>
+
+            <button id="questionBtn" class="main-btn">
+                Continue 💖
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= QUESTION ================= -->
+
+    <section id="questionSection" class="section hidden">
+
+        <div class="glass-card question-card">
+
+            <h1 class="question-title">
+                Will You Be My Girlfriend?
+            </h1>
+
+            <div class="button-group">
+
+                <button id="yesBtn" class="yes-btn">
+                    YES 💖
+                </button>
+
+                <button id="noBtn" class="no-btn">
+                    NO 😭
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= YES PAGE ================= -->
+
+    <section id="yesPage" class="section hidden">
+
+        <div class="glass-card success-card">
+
+            <h1 class="success-title">
+                WELL THAT WAS EASY 😭💖
+            </h1>
+
+            <p class="success-text">
+                You really said yes that fast huh...
+            </p>
+
+            <button id="goBackBtn" class="main-btn">
+                Go Back
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FINAL PAGE ================= -->
+
+    <section id="finalPage" class="section hidden">
+
+        <div class="glass-card">
+
+            <h1 class="main-title">
+                One Last Thing 💖
+            </h1>
+
+            <p class="subtitle">
+                Let’s save our first memory together.
+            </p>
+
+            <div class="photo-frame">
+
+                <img id="finalImage" src="" alt="">
+
+            </div>
+
+            <input type="file" id="imageInput" accept="image/*">
+
+        </div>
+
+    </section>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
